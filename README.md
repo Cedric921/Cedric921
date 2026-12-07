@@ -19,17 +19,19 @@
 ## 🌍 Open source
 
 <!-- OSS:START -->
-<sub><b>327</b> merged pull requests (+43 open) across <b>19</b> open-source projects — most have a short write-up on my blog · <a href="https://cedric-karungu.vercel.app/en#open-source">live PR tree</a> · updated 2026-11-30</sub>
+<sub><b>327</b> merged pull requests (+43 open) across <b>21</b> open-source projects — most have a short write-up on my blog · <a href="https://cedric-karungu.vercel.app/en#open-source">live PR tree</a> · updated 2026-12-07</sub>
 
 | Project | Stars | What it is | My PRs | Write-up |
 |---|---|---|---|---|
-| [Ever Gauzy](https://github.com/ever-co/ever-gauzy/pulls?q=is%3Apr+author%3ACedric921) | ★ 8.9k | Open-source ERP / CRM / HRM | **122** merged | [Read](https://cedric-karungu.vercel.app/en/blog/open-source-ever-gauzy) |
-| [Ever Teams](https://github.com/ever-co/ever-teams/pulls?q=is%3Apr+author%3ACedric921) | ★ 612 | Open-source work and time tracking | **70** merged | — |
-| [RTK](https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+author%3ACedric921) | ★ 88k | Rust CLI that cuts LLM token use on dev commands | **2** merged · 9 open | — |
+| [Ever Gauzy](https://github.com/ever-co/gauzy/pulls?q=is%3Apr+author%3ACedric921) | ★ 8.9k | Open-source ERP / CRM / HRM | **122** merged | [Read](https://cedric-karungu.vercel.app/en/blog/open-source-ever-gauzy) |
+| [Ever Teams](https://github.com/ever-co/teams/pulls?q=is%3Apr+author%3ACedric921) | ★ 613 | Open-source work and time tracking | **70** merged | — |
+| [RTK](https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+author%3ACedric921) | ★ 89k | Rust CLI that cuts LLM token use on dev commands | **2** merged · 9 open | — |
 | [SurfSense](https://github.com/MODSetter/SurfSense/pulls?q=is%3Apr+author%3ACedric921) | ★ 17k | Private, offline NotebookLM alternative | **31** merged · 1 open | [Read](https://cedric-karungu.vercel.app/en/blog/open-source-surfsense) |
 | [Memnox](https://github.com/Memnox/memnox-runtime/pulls?q=is%3Apr+author%3ACedric921) | ★ 11 | Security guard for AI coding agents | **17** merged · 6 open | [Read](https://cedric-karungu.vercel.app/en/blog/open-source-memnox) |
 | **Expo · React Native**<br>[expo](https://github.com/expo/expo/pulls?q=is%3Apr+author%3ACedric921) · [react-native](https://github.com/react/react-native/pulls?q=is%3Apr+author%3ACedric921) | ★ 127k | Cross-platform mobile apps | **5** merged · 10 open | [Read](https://cedric-karungu.vercel.app/en/blog/open-source-expo-react-native) |
 | [SOS Academy](https://github.com/Shinobi-Open-Source-Academy/sos-academy-platform/pulls?q=is%3Apr+author%3ACedric921) | ★ 17 | Mentoring platform for new open-source devs | **1** merged · 13 open | [Read](https://cedric-karungu.vercel.app/en/blog/open-source-sos-academy) |
+| [gauzy](https://github.com/ever-co/gauzy/pulls?q=is%3Apr+author%3ACedric921) | ★ 8.9k | Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co | **122** merged | — |
+| [teams](https://github.com/ever-co/teams/pulls?q=is%3Apr+author%3ACedric921) | ★ 613 | Ever® Teams™ - The Workplace for Humans. Open Work & Productivity Platform - https://ever.team | **70** merged | — |
 
 <sub>Also contributed to: <a href="https://github.com/Open-Source-Kigali/osk-frontend/pulls?q=is%3Apr+author%3ACedric921">Open-Source-Kigali/osk-frontend</a> · <a href="https://github.com/kaliacad/mostvisitedarticle/pulls?q=is%3Apr+author%3ACedric921">kaliacad/mostvisitedarticle</a> · <a href="https://github.com/kaliacad/atracker/pulls?q=is%3Apr+author%3ACedric921">kaliacad/atracker</a> · <a href="https://github.com/Bam92/student-proejects-api/pulls?q=is%3Apr+author%3ACedric921">Bam92/student-proejects-api</a> · <a href="https://github.com/gabrielbuhendwa/mentor-portfolio/pulls?q=is%3Apr+author%3ACedric921">gabrielbuhendwa/mentor-portfolio</a> · <a href="https://github.com/Alfredbis29/HireMe.AI/pulls?q=is%3Apr+author%3ACedric921">Alfredbis29/HireMe.AI</a> · <a href="https://github.com/Bam92/student-projects-frontend/pulls?q=is%3Apr+author%3ACedric921">Bam92/student-projects-frontend</a> · <a href="https://github.com/CREDO23/TODO_LIST/pulls?q=is%3Apr+author%3ACedric921">CREDO23/TODO_LIST</a> · <a href="https://github.com/Arweave-Africa/Arweave_Africa_Website/pulls?q=is%3Apr+author%3ACedric921">Arweave-Africa/Arweave_Africa_Website</a> · <a href="https://github.com/gda-team/todo-api/pulls?q=is%3Apr+author%3ACedric921">gda-team/todo-api</a> · <a href="https://github.com/gda-team/node-crud/pulls?q=is%3Apr+author%3ACedric921">gda-team/node-crud</a> · <a href="https://github.com/jethron22/QuizApp/pulls?q=is%3Apr+author%3ACedric921">jethron22/QuizApp</a></sub>
 <!-- OSS:END -->
